@@ -1,0 +1,51 @@
+📜 Privacy Policy (Politique de Confidentialité)
+
+Privacy Policy for Maze Game
+
+
+1. Information We Collect
+
+Personal Information: Our app does not require users to provide personal information such as name, email, or phone number.
+
+Non-Personal Information: We may collect non-identifiable information automatically, such as device type, operating system, app usage statistics, and error reports.
+
+2. Use of Information
+
+The information collected is used solely for:
+
+Improving app performance and user experience.
+
+Debugging and resolving technical issues.
+
+Showing ads through third-party services (e.g., Google AdMob).
+
+3. Advertising
+
+Our app may display ads provided by third-party partners (such as Google AdMob). These partners may use cookies or unique device identifiers to serve personalized ads.
+👉 You can opt out of personalized advertising through your device settings (Google Settings > Ads > Opt out of Ads Personalization).
+
+4. Data Security
+
+We implement reasonable security measures to protect user data. However, please note that no method of transmission or storage is 100% secure.
+
+5. Children’s Privacy
+
+This app is designed for educational and entertainment purposes for children.
+We do not knowingly collect personal information from children under 13. If we discover that personal data has been provided by a child, we will delete it immediately.
+
+6. Third-Party Services
+
+The app may use third-party libraries and services (such as Google AdMob or Google Play Services). These services may collect information as described in their own privacy policies:
+
+Google Play Services
+
+AdMob
+
+7. Changes to This Policy
+
+We may update this Privacy Policy from time to time. Any changes will be published on this page with a new "Last Updated" date.
+
+8. Contact Us
+
+If you have any questions about this Privacy Policy, please contact us:
+📧 Email: mathsyoussef2018@gmail.com
